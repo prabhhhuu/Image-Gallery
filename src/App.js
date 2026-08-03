@@ -28,7 +28,13 @@ function App() {
         </main>
 
         <footer className="page__footer">
-          <p>Add a new object to galleryData.js and a new card appears here automatically.</p>
+          <p>
+            Curated with care by{" "}
+            <span className="page__footer-name">Prabhu</span>
+          </p>
+          <p className="page__footer-sub">
+            A small board of places worth remembering.
+          </p>
         </footer>
       </div>
     </>
